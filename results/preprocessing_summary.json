@@ -1,0 +1,13 @@
+{
+    "original_samples": 150,
+    "duplicates_removed": 1,
+    "cleaned_samples": 149,
+    "missing_values": 0,
+    "number_of_features": 4,
+    "number_of_classes": 3,
+    "training_samples": 119,
+    "testing_samples": 30,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified_split": true
+}

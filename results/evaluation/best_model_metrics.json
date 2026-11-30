@@ -1,0 +1,14 @@
+{
+    "Model": "Support Vector Machine",
+    "Accuracy": 0.9666666666666667,
+    "Precision": 0.9696969696969697,
+    "Recall": 0.9666666666666667,
+    "F1 Score": 0.9665831244778612,
+    "ROC AUC": 0.9983333333333334,
+    "Log Loss": 0.13590691290928392,
+    "Brier Score": 0.06354692197746242,
+    "Inference Time (s)": 0.014896800013957545,
+    "Test Samples": 30,
+    "Correct Predictions": 29,
+    "Incorrect Predictions": 1
+}
